@@ -1,0 +1,12 @@
+# Never commit secrets or personal data
+*.apk
+*.json
+*.xml
+*.vcf
+*.gpg
+*.tar
+Aegis-Backups/
+SMSBackup/
+phone-backup/
+cold-staging/
+__pycache__/
